@@ -1,165 +1,165 @@
-# 🎬 ВК Маруся Cinema (https://shohinalimov.github.io/vk-marusya-cinema/)
+# 🎬 VK Marusya Cinema (https://shohinalimov.github.io/vk-marusya-cinema/)
 
-Бета-версия популярного стримингового сервиса от ВК Маруси - платформы для поиска фильмов и управления избранным.
+A beta version of the popular streaming service from VK Marusya, a platform for finding movies and managing a favorites list.
 
-## 📋 Описание проекта
+## 📋 Project description
 
-Cinema Guide - это современное веб-приложение, которое позволяет пользователям:
-- 🎲 Выбирать случайные фильмы для просмотра
-- 🏆 Просматривать топ-10 фильмов по IMDb-рейтингу
-- 🎭 Исследовать фильмы по жанрам
-- 🔍 Искать фильмы по названию
-- ❤️ Добавлять фильмы в избранное
-- 👤 Управлять личным аккаунтом
-- 🎥 Просматривать трейлеры
+Cinema Guide is a modern web application that lets users:
+- 🎲 Get a random movie to watch
+- 🏆 Browse the top 10 movies by IMDb rating
+- 🎭 Explore movies by genre
+- 🔍 Search movies by title
+- ❤️ Add movies to favorites
+- 👤 Manage a personal account
+- 🎥 Watch trailers
 
-## 🚀 Технологический стек
+## 🚀 Tech stack
 
-- **Frontend Framework:** React 18
+- **Frontend framework:** React 18
 - **Language:** TypeScript
-- **Build Tool:** Vite
-- **State Management:** React Context API
+- **Build tool:** Vite
+- **State management:** React Context API
 - **Routing:** React Router
-- **HTTP Client:** Axios
+- **HTTP client:** Axios
 - **Styling:** SCSS
-- **Authentication:** Session-based (Cookies)
+- **Authentication:** Session-based (cookies)
 
-## 📁 Структура проекта
+## 📁 Project structure
 
 ```
 src/
 ├── assets/
-│   ├── icons/          # Иконки
-│   ├── styles/         # Стили
+│   ├── icons/          # Icons
+│   ├── styles/         # Styles
 |
-├── components/         # Переиспользуемые компоненты
-│   ├── AuthForm/       # Формы регистрация и логина 
-│   ├── AuthModal/      # Навигация для форм
-│   ├── Footer/         # Футер
-│   ├── Header/         # Шапка страницы
+├── components/         # Reusable components
+│   ├── AuthForm/       # Registration and login forms
+│   ├── AuthModal/      # Navigation for the forms
+│   ├── Footer/         # Footer
+│   ├── Header/         # Page header
 │   └── ...
 |
-├── lib/                   # Конфигурации и общие утилиты
-|   └── queryClient.ts     # Конфигурация React Query 
+├── lib/                   # Configuration and shared utilities
+|   └── queryClient.ts     # React Query configuration
 |
-├── pages/              # Страницы приложения
-│   ├── AccountPage/    # Страница аккаунта
-│   ├── GenresPage/     # Страница жанров
-│   ├── HomePage/       # Главная страница
-│   └── MoviePage/      # Страница фильма
+├── pages/              # Application pages
+│   ├── AccountPage/    # Account page
+│   ├── GenresPage/     # Genres page
+│   ├── HomePage/       # Home page
+│   └── MoviePage/      # Movie page
 |
-├── context/                     # React Context провайдеры
-│   ├── AuthContext.tsx          # Контекст авторизации
-│   ├── FavoritesContext.tsx     # Контекст избранных фильмов
+├── context/                     # React Context providers
+│   ├── AuthContext.tsx          # Authentication context
+│   ├── FavoritesContext.tsx     # Favorite movies context
 │   └── ...
 |
-├── services/           # API сервисы
+├── services/           # API services
 │   └── api.ts          # API
 |
-├── types/              # TypeScript типы
-├── ui/                 # Часто переиспользуемые элементы
-├── validation/         # Схемы валидаций
-└── hooks/              # Кастомные хуки
+├── types/              # TypeScript types
+├── ui/                 # Frequently reused elements
+├── validation/         # Validation schemas
+└── hooks/              # Custom hooks
 ```
 
-## ⚙️ Установка и запуск
+## ⚙️ Installation and run
 
-### Требования
-- Node.js версии 16 или выше
-- npm или yarn
+### Requirements
+- Node.js version 16 or higher
+- npm or yarn
 
-### Установка зависимостей
+### Install dependencies
 ```bash
 npm install
-# или
+# or
 yarn install
 ```
 
-### Запуск в режиме разработки
+### Run in development mode
 ```bash
 npm run dev
-# или
+# or
 yarn dev
 ```
 
-Приложение будет доступно по адресу `http://localhost:5173`
+The app will be available at `http://localhost:5173`
 
-### Сборка для продакшена
+### Build for production
 ```bash
 npm run build
-# или
+# or
 yarn build
 ```
 
-### Предварительный просмотр сборки
+### Preview the build
 ```bash
 npm run preview
-# или
+# or
 yarn preview
 ```
 
 ## 🌐 API
 
-Приложение использует внешний API для получения данных о фильмах.
+The app uses an external API to get movie data.
 
 **Base URL:** `https://cinemaguide.skillbox.cc`
 
-**Документация API:** [https://cinemaguide.skillbox.cc/docs/](https://cinemaguide.skillbox.cc/docs/)
+**API documentation:** [https://cinemaguide.skillbox.cc/docs/](https://cinemaguide.skillbox.cc/docs/)
 
-### Основные эндпоинты:
-- `GET /movie/top10` - Топ-10 фильмов
-- `GET /movie/random` - Случайный фильм
-- `GET /genres` - Список жанров
-- `GET /movie?genre={genre}` - Фильмы по жанру
-- `GET /movie/{id}` - Детали фильма
-- `POST /auth/login` - Авторизация
-- `POST /auth/register` - Регистрация
-- `GET /favorites` - Избранные фильмы
-- `POST /favorites` - Добавить в избранное
+### Main endpoints:
+- `GET /movie/top10` - Top 10 movies
+- `GET /movie/random` - Random movie
+- `GET /genres` - List of genres
+- `GET /movie?genre={genre}` - Movies by genre
+- `GET /movie/{id}` - Movie details
+- `POST /auth/login` - Log in
+- `POST /auth/register` - Register
+- `GET /favorites` - Favorite movies
+- `POST /favorites` - Add to favorites
 
-## 🔐 Авторизация
+## 🔐 Authentication
 
-Приложение использует session-based авторизацию с cookies:
-- При успешной авторизации сервер устанавливает cookie с информацией о сессии
-- Все запросы отправляются с `credentials: 'include'`
-- Сессия автоматически продлевается при активности пользователя
-- При выходе cookie удаляются с сервера и клиента
+The app uses session-based authentication with cookies:
+- After a successful login, the server sets a cookie with the session information
+- All requests are sent with `credentials: 'include'`
+- The session is extended automatically while the user is active
+- On logout, the cookies are removed from the server and the client
 
-## 📱 Функциональность
+## 📱 Features
 
-### Главная страница
-- **Случайный фильм:** Отображение случайного фильма с возможностью обновления
-- **Топ-10:** Лучшие фильмы по IMDb-рейтингу
+### Home page
+- **Random movie:** Shows a random movie, with the option to refresh it
+- **Top 10:** The best movies by IMDb rating
 
-### Страницы жанров
-- **Список жанров:** Карточки с различными киножанрами
-- **Фильмы жанра:** Фильтрованный список с пагинацией (по 10 фильмов)
+### Genre pages
+- **Genre list:** Cards with different movie genres
+- **Genre movies:** A filtered list with pagination (10 movies per page)
 
-### Страница фильма
-- Подробная информация о фильме
-- Просмотр трейлера в модальном окне
-- Добавление/удаление из избранного (для авторизованных пользователей)
+### Movie page
+- Detailed information about the movie
+- Trailer playback in a modal window
+- Add to or remove from favorites (for logged-in users)
 
-### Аккаунт пользователя
-- Личная информация
-- Список избранных фильмов
-- Возможность выхода из аккаунта
+### User account
+- Personal information
+- List of favorite movies
+- Log out
 
-### Поиск
-- Поиск фильмов по названию через модальное окно
+### Search
+- Search movies by title in a modal window
 
-## 🎨 UI/UX особенности
+## 🎨 UI/UX features
 
-- **Адаптивный дизайн:** Поддержка всех устройств
-- **Модальные окна:** Для авторизации, поиска и просмотра трейлеров
-- **Lazy Loading:** Подгрузка контента по требованию
-- **Smooth анимации:** Плавные переходы между состояниями
-- **Error Handling:** Обработка ошибок с уведомлениями
+- **Responsive design:** Works on all devices
+- **Modal windows:** For login, search and trailers
+- **Lazy loading:** Content is loaded on demand
+- **Smooth animations:** Soft transitions between states
+- **Error handling:** Errors are shown with notifications
 
-## 📄 Лицензия
+## 📄 License
 
-Проект разработан в рамках учебного курса "React.js" от Skillbox.
+The project was developed as part of the "React.js" course by Skillbox.
 
-## 👥 Команда разработки
+## 👥 Development team
 
-Проект создан как финальная работа курса "React.js" для демонстрации навыков разработки современных веб-приложений на React с TypeScript.
+The project was created as the final work of the "React.js" course, to demonstrate skills in building modern web applications with React and TypeScript.
